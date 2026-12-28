@@ -26,10 +26,10 @@ const int signalPin = 15;
 // ============================================================
 
 // Allow the audio board to fully boot
-const unsigned long startupHighTime = 1000;
+const unsigned long startupHighTime = 500;
 
 // Duration of the initial audio trigger
-const unsigned long startupPulseLength = 150;
+const unsigned long startupPulseLength = 200;
 
 // Power down after 120 seconds of inactivity
 const unsigned long inactivityTime = 120000;
